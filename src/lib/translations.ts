@@ -135,7 +135,7 @@ export const translations: Translations = {
     team: {
       title: 'Takımımız',
       intro:
-        'Takım beş alt takıma bölünüyor. Her öğrenci en az bir alt takımda çalışıyor, birden fazlasında da yer alabiliyor. Yazılım ve elektrik gibi birbirine yakın alanlarda ortak çalışma sık oluyor.',
+        'Takım beş alt takıma bölünüyor. Bir öğrenci birden fazla alt takımda yer alabiliyor; yazılım ve elektrik gibi birbirine yakın alanlarda ortak çalışma sık oluyor.',
       hub_label: 'Takım',
       branches: {
         mekanik: {
@@ -164,7 +164,7 @@ export const translations: Translations = {
       },
       mentoring_title: 'Mentorluk',
       mentoring_text:
-        'Mentorlarımız öğretmenlerimiz, mühendisler ve takımdan mezun olup geri dönenlerden oluşuyor. Alt takımlara eğitim veriyor, teknik kararlarda yol gösteriyorlar.',
+        'Mentorlarımız arasında öğretmenlerimiz ve takımdan mezun olup geri dönenler var. Alt takımlara eğitim veriyor, teknik kararlarda yol gösteriyorlar.',
       join_title: 'Takıma Katılım',
       join_text:
         'Yeni üye alımı her yıl Eylül–Ekim aylarında yapılıyor. Aralık 2026 itibarıyla takıma 34 yeni öğrenci katıldı ve 2027 sezonuna alt takım eğitimleriyle hazırlanıyor.',
@@ -188,7 +188,7 @@ export const translations: Translations = {
         robot2026: {
           title: 'FRC Robot 2026 – REBUILT',
           description:
-            'Mecanum sürüşlü şasimizin üzerine taret, atıcı ve alım mekanizması kurduk. Limelight 3 kamerayla AprilTag hizalaması yapıyor. Bu robotla Avrasya Regional’da Jüri Özel Ödülü’nü aldık.',
+            'Mecanum sürüşlü şasimizin üzerine taret, atıcı ve alım mekanizması kurduk. Limelight 3 kamerayla AprilTag hizalaması yapıyor. Bu robotla Avrasya Regional’da yarıştık ve takım olarak Jüri Özel Ödülü’nü aldık.',
           tags: 'Mekanik, Yazılım, Elektrik',
           meta: '2026 Sezonu',
         },
@@ -202,7 +202,7 @@ export const translations: Translations = {
         community: {
           title: 'Topluluk Projeleri',
           description:
-            'Atölyemizde soba üretip ihtiyaç sahiplerine ulaştırdık. Yaşlıları ziyaret ettik, özel ihtiyaçlı çocuklarla bir araya geldik. Mart 2026’da Çerkezköy’de yaklaşık 20 kg mama toplayıp sokak hayvanlarına dağıttık.',
+            'Şubat 2023 depremlerinden sonra okul atölyemizde soba üretip deprem bölgesine gönderdik. Yaşlıları ziyaret ettik, özel ihtiyaçlı çocuklarla çalışmalar yaptık. Çerkezköy Gençlik Merkezi ile sokak hayvanları için barınak inşa ettik, Orman Haftası’nda 26 çam fidanı diktik. Mart 2026’da yaklaşık 20 kg mama toplayıp Çerkezköy’deki sokak hayvanlarına dağıttık.',
           tags: 'Sosyal Sorumluluk, Toplum Hizmeti',
           meta: 'Sürekli',
         },
@@ -223,7 +223,7 @@ export const translations: Translations = {
         outreach: {
           title: 'Okul Ziyaretleri ve STEM',
           description:
-            'Çerkezköy’deki ilkokul, ortaokul ve liselere giderek robotumuzu ve FIRST’ü tanıtıyoruz. GOAT Fest’te bölgedeki öğrencileri robotla buluşturuyoruz. ELMAS Programı kapsamında öğrenci proje fikirlerini kitapçık hâlinde İl Milli Eğitim Müdürlüğü’ne sunduk.',
+            'Çerkezköy’deki ilkokul, ortaokul ve liselere giderek robotumuzu ve FIRST’ü tanıtıyoruz. GOAT Fest’i kendimiz düzenliyoruz. ELMAS Programı kapsamında öğrenci proje fikirlerini kitapçık hâlinde İl Milli Eğitim Müdürlüğü’ne sunduk.',
           tags: 'Eğitim, GOAT Fest, ELMAS',
           meta: 'Sürekli',
         },
@@ -817,7 +817,7 @@ export const translations: Translations = {
     team: {
       title: 'Our Team',
       intro:
-        'The team is split into five sub-teams. Every student works in at least one and can join several. Closely related areas such as software and electrical often work together.',
+        'The team is split into five sub-teams. A student can be part of more than one; closely related areas such as software and electrical often work together.',
       hub_label: 'Team',
       branches: {
         mekanik: {
@@ -846,7 +846,7 @@ export const translations: Translations = {
       },
       mentoring_title: 'Mentoring',
       mentoring_text:
-        'Our mentors are teachers, engineers and alumni who came back to the team. They train the sub-teams and guide technical decisions.',
+        'Our mentors include our teachers and alumni who came back to the team. They train the sub-teams and guide technical decisions.',
       join_title: 'Joining the Team',
       join_text:
         'We recruit new members every September–October. As of December 2026, 34 new students have joined and are preparing for the 2027 season through sub-team training.',
@@ -870,7 +870,7 @@ export const translations: Translations = {
         robot2026: {
           title: 'FRC Robot 2026 – REBUILT',
           description:
-            'We built a turret, shooter and intake on top of our mecanum chassis. A Limelight 3 camera handles AprilTag alignment. With this robot we won the Judges’ Award at the Avrasya Regional.',
+            'We built a turret, shooter and intake on top of our mecanum chassis. A Limelight 3 camera handles AprilTag alignment. We competed with it at the Avrasya Regional, where the team received the Judges’ Award.',
           tags: 'Mechanical, Software, Electrical',
           meta: '2026 Season',
         },
@@ -884,7 +884,7 @@ export const translations: Translations = {
         community: {
           title: 'Community Projects',
           description:
-            'We built stoves in our workshop and delivered them to families in need. We visited elderly people and spent time with children with special needs. In March 2026 we collected about 20 kg of pet food and distributed it to street animals in Çerkezköy.',
+            'After the February 2023 earthquakes we built stoves in our school workshop and sent them to the disaster area. We visited elderly people and worked with children with special needs. With Çerkezköy Youth Centre we built a shelter for street animals, and we planted 26 pine saplings during Forestry Week. In March 2026 we collected about 20 kg of pet food and distributed it to street animals in Çerkezköy.',
           tags: 'Social Responsibility, Service',
           meta: 'Ongoing',
         },
@@ -905,7 +905,7 @@ export const translations: Translations = {
         outreach: {
           title: 'School Visits and STEM',
           description:
-            'We visit primary, middle and high schools in Çerkezköy to show our robot and introduce FIRST. At GOAT Fest we bring local students together with the robot. Through the ELMAS Program we presented student project ideas as a booklet to the Provincial Directorate of National Education.',
+            'We visit primary, middle and high schools in Çerkezköy to show our robot and introduce FIRST. We also run our own event, GOAT Fest. Through the ELMAS Program we presented student project ideas as a booklet to the Provincial Directorate of National Education.',
           tags: 'Education, GOAT Fest, ELMAS',
           meta: 'Ongoing',
         },

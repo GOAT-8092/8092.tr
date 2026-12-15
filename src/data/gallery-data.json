@@ -3,12 +3,12 @@
     {
       "filename": "general-2024-04.jpg",
       "title": {
-        "tr": "2025 Robotumuz",
-        "en": "Our 2025 Robot"
+        "tr": "REEFSCAPE Robotumuz",
+        "en": "Our REEFSCAPE Robot"
       },
       "subtitle": {
-        "tr": "REEFSCAPE sezonu için tasarlanan şampiyon robotumuz",
-        "en": "Our championship robot designed for the REEFSCAPE season"
+        "tr": "2025 sezonu için tasarladığımız robot",
+        "en": "The robot we designed for the 2025 season"
       },
       "category": "robots"
     },
@@ -27,12 +27,12 @@
     {
       "filename": "general-2024-06.jpg",
       "title": {
-        "tr": "2024 Robotu",
-        "en": "2024 Robot"
+        "tr": "Robotumuz",
+        "en": "Our Robot"
       },
       "subtitle": {
-        "tr": "Crescendo sezonu için tasarlanan robotumuz",
-        "en": "Our robot designed for the Crescendo season"
+        "tr": "Atölyeden",
+        "en": "From the workshop"
       },
       "category": "robots"
     },
@@ -63,722 +63,806 @@
     {
       "filename": "general-2024-09.jpg",
       "title": {
-        "tr": "Mentorlerimiz",
+        "tr": "Mentorlarımız",
         "en": "Our Mentors"
       },
       "subtitle": {
-        "tr": "Takımımıza rehberlik değer mentorlerimiz",
-        "en": "Our valuable mentors who guide our team"
+        "tr": "Takımımıza rehberlik eden mentorlarımız",
+        "en": "The mentors who guide our team"
       },
       "category": "team"
     },
     {
       "filename": "general-2024-10.jpg",
       "title": {
-        "tr": "Boğaz Yarışması 2025",
-        "en": "Bosphorus Competition 2025"
+        "tr": "Bosphorus Regional 2025",
+        "en": "Bosphorus Regional 2025"
       },
       "subtitle": {
-        "tr": "2025 Boğaz FRC bölgesel yarışmasından anlar",
-        "en": "Moments from the 2025 Bosphorus FRC regional competition"
+        "tr": "2025 FRC Bosphorus Regional’dan",
+        "en": "From the 2025 FRC Bosphorus Regional"
       },
       "category": "competitions"
     },
     {
-      "filename": "general-2024-13.jpg",
+      "filename": "arsiv-barinak.jpg",
       "title": {
-        "tr": "Görüntü general-2024-13.jpg",
-        "en": "Image general-2024-13.jpg"
+        "tr": "Sokak Hayvanları İçin Barınak",
+        "en": "Shelter for Street Animals"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Çerkezköy Gençlik Merkezi ile birlikte inşa ettik",
+        "en": "Built together with Çerkezköy Youth Centre"
       },
-      "category": "robots"
+      "category": "outreach"
+    },
+    {
+      "filename": "arsiv-fidan.jpg",
+      "title": {
+        "tr": "Orman Haftası",
+        "en": "Forestry Week"
+      },
+      "subtitle": {
+        "tr": "26 çam fidanı diktik",
+        "en": "We planted 26 pine saplings"
+      },
+      "category": "outreach"
+    },
+    {
+      "filename": "arsiv-bilgeis.jpg",
+      "title": {
+        "tr": "“Herkes için Yapay Zeka”",
+        "en": "“AI for Everyone”"
+      },
+      "subtitle": {
+        "tr": "ODTÜ Bilgeİş eğitimine alt yazı katkısı",
+        "en": "Subtitle contribution to the METU Bilgeİş course"
+      },
+      "category": "outreach"
+    },
+    {
+      "filename": "arsiv-cevre.jpg",
+      "title": {
+        "tr": "Çevre Temizliği",
+        "en": "Environmental Clean-up"
+      },
+      "subtitle": {
+        "tr": "Takımca park temizliği",
+        "en": "Park clean-up as a team"
+      },
+      "category": "outreach"
+    },
+    {
+      "filename": "arsiv-muhendis.jpg",
+      "title": {
+        "tr": "Okul Sunumları",
+        "en": "School Presentations"
+      },
+      "subtitle": {
+        "tr": "Öğrencilere FIRST ve robotik anlatımı",
+        "en": "Introducing FIRST and robotics to students"
+      },
+      "category": "outreach"
+    },
+    {
+      "filename": "arsiv-tohum.jpg",
+      "title": {
+        "tr": "Okul Etkinliği",
+        "en": "School Event"
+      },
+      "subtitle": {
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
+      },
+      "category": "outreach"
+    },
+    {
+      "filename": "arsiv-bilim.jpg",
+      "title": {
+        "tr": "Çevrim İçi Buluşma",
+        "en": "Online Meeting"
+      },
+      "subtitle": {
+        "tr": "Uzaktan takım çalışması",
+        "en": "Remote team session"
+      },
+      "category": "outreach"
+    },
+    {
+      "filename": "general-2024-13.jpg",
+      "title": {
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
+      },
+      "subtitle": {
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
+      },
+      "category": "team"
     },
     {
       "filename": "general-2024-14.jpg",
       "title": {
-        "tr": "Görüntü general-2024-14.jpg",
-        "en": "Image general-2024-14.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-15.jpg",
       "title": {
-        "tr": "Görüntü general-2024-15.jpg",
-        "en": "Image general-2024-15.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-16.jpg",
       "title": {
-        "tr": "Görüntü general-2024-16.jpg",
-        "en": "Image general-2024-16.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-18.jpg",
       "title": {
-        "tr": "Görüntü general-2024-18.jpg",
-        "en": "Image general-2024-18.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-19.jpg",
       "title": {
-        "tr": "Görüntü general-2024-19.jpg",
-        "en": "Image general-2024-19.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-21.jpg",
       "title": {
-        "tr": "Görüntü general-2024-21.jpg",
-        "en": "Image general-2024-21.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-22.jpg",
       "title": {
-        "tr": "Görüntü general-2024-22.jpg",
-        "en": "Image general-2024-22.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-23.jpg",
       "title": {
-        "tr": "Görüntü general-2024-23.jpg",
-        "en": "Image general-2024-23.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-24.jpg",
       "title": {
-        "tr": "Görüntü general-2024-24.jpg",
-        "en": "Image general-2024-24.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-25.jpg",
       "title": {
-        "tr": "Görüntü general-2024-25.jpg",
-        "en": "Image general-2024-25.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-26.jpg",
       "title": {
-        "tr": "Görüntü general-2024-26.jpg",
-        "en": "Image general-2024-26.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-27.jpg",
       "title": {
-        "tr": "Görüntü general-2024-27.jpg",
-        "en": "Image general-2024-27.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-28.jpg",
       "title": {
-        "tr": "Görüntü general-2024-28.jpg",
-        "en": "Image general-2024-28.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-29.jpg",
       "title": {
-        "tr": "Görüntü general-2024-29.jpg",
-        "en": "Image general-2024-29.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-30.jpg",
       "title": {
-        "tr": "Görüntü general-2024-30.jpg",
-        "en": "Image general-2024-30.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-31.jpg",
       "title": {
-        "tr": "Görüntü general-2024-31.jpg",
-        "en": "Image general-2024-31.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-32.jpg",
       "title": {
-        "tr": "Görüntü general-2024-32.jpg",
-        "en": "Image general-2024-32.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-33.jpg",
       "title": {
-        "tr": "Görüntü general-2024-33.jpg",
-        "en": "Image general-2024-33.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-34.jpg",
       "title": {
-        "tr": "Görüntü general-2024-34.jpg",
-        "en": "Image general-2024-34.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-35.jpg",
       "title": {
-        "tr": "Görüntü general-2024-35.jpg",
-        "en": "Image general-2024-35.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-36.jpg",
       "title": {
-        "tr": "Görüntü general-2024-36.jpg",
-        "en": "Image general-2024-36.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-37.jpg",
       "title": {
-        "tr": "Görüntü general-2024-37.jpg",
-        "en": "Image general-2024-37.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-38.jpg",
       "title": {
-        "tr": "Görüntü general-2024-38.jpg",
-        "en": "Image general-2024-38.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-39.jpg",
       "title": {
-        "tr": "Görüntü general-2024-39.jpg",
-        "en": "Image general-2024-39.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-40.jpg",
       "title": {
-        "tr": "Görüntü general-2024-40.jpg",
-        "en": "Image general-2024-40.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-41.jpg",
       "title": {
-        "tr": "Görüntü general-2024-41.jpg",
-        "en": "Image general-2024-41.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-42.jpg",
       "title": {
-        "tr": "Görüntü general-2024-42.jpg",
-        "en": "Image general-2024-42.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-43.jpg",
       "title": {
-        "tr": "Görüntü general-2024-43.jpg",
-        "en": "Image general-2024-43.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-44.jpg",
       "title": {
-        "tr": "Görüntü general-2024-44.jpg",
-        "en": "Image general-2024-44.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-45.jpg",
       "title": {
-        "tr": "Görüntü general-2024-45.jpg",
-        "en": "Image general-2024-45.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-46.jpg",
       "title": {
-        "tr": "Görüntü general-2024-46.jpg",
-        "en": "Image general-2024-46.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-47.jpg",
       "title": {
-        "tr": "Görüntü general-2024-47.jpg",
-        "en": "Image general-2024-47.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-48.jpg",
       "title": {
-        "tr": "Görüntü general-2024-48.jpg",
-        "en": "Image general-2024-48.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-49.jpg",
       "title": {
-        "tr": "Görüntü general-2024-49.jpg",
-        "en": "Image general-2024-49.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-50.jpg",
       "title": {
-        "tr": "Görüntü general-2024-50.jpg",
-        "en": "Image general-2024-50.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-51.jpg",
       "title": {
-        "tr": "Görüntü general-2024-51.jpg",
-        "en": "Image general-2024-51.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-52.jpg",
       "title": {
-        "tr": "Görüntü general-2024-52.jpg",
-        "en": "Image general-2024-52.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-53.jpg",
       "title": {
-        "tr": "Görüntü general-2024-53.jpg",
-        "en": "Image general-2024-53.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-54.jpg",
       "title": {
-        "tr": "Görüntü general-2024-54.jpg",
-        "en": "Image general-2024-54.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-55.jpg",
       "title": {
-        "tr": "Görüntü general-2024-55.jpg",
-        "en": "Image general-2024-55.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-56.jpg",
       "title": {
-        "tr": "Görüntü general-2024-56.jpg",
-        "en": "Image general-2024-56.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-57.jpg",
       "title": {
-        "tr": "Görüntü general-2024-57.jpg",
-        "en": "Image general-2024-57.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-58.jpg",
       "title": {
-        "tr": "Görüntü general-2024-58.jpg",
-        "en": "Image general-2024-58.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-59.jpg",
       "title": {
-        "tr": "Görüntü general-2024-59.jpg",
-        "en": "Image general-2024-59.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-60.jpg",
       "title": {
-        "tr": "Görüntü general-2024-60.jpg",
-        "en": "Image general-2024-60.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-61.jpg",
       "title": {
-        "tr": "Görüntü general-2024-61.jpg",
-        "en": "Image general-2024-61.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-62.jpg",
       "title": {
-        "tr": "Görüntü general-2024-62.jpg",
-        "en": "Image general-2024-62.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-67.jpg",
       "title": {
-        "tr": "Görüntü general-2024-67.jpg",
-        "en": "Image general-2024-67.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-68.jpg",
       "title": {
-        "tr": "Görüntü general-2024-68.jpg",
-        "en": "Image general-2024-68.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-69.jpg",
       "title": {
-        "tr": "Görüntü general-2024-69.jpg",
-        "en": "Image general-2024-69.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-70.jpg",
       "title": {
-        "tr": "Görüntü general-2024-70.jpg",
-        "en": "Image general-2024-70.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-71.jpg",
       "title": {
-        "tr": "Görüntü general-2024-71.jpg",
-        "en": "Image general-2024-71.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-72.jpg",
       "title": {
-        "tr": "Görüntü general-2024-72.jpg",
-        "en": "Image general-2024-72.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-73.jpg",
       "title": {
-        "tr": "Görüntü general-2024-73.jpg",
-        "en": "Image general-2024-73.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-74.jpg",
       "title": {
-        "tr": "Görüntü general-2024-74.jpg",
-        "en": "Image general-2024-74.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-75.jpg",
       "title": {
-        "tr": "Görüntü general-2024-75.jpg",
-        "en": "Image general-2024-75.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     },
     {
       "filename": "general-2024-76.jpg",
       "title": {
-        "tr": "Görüntü general-2024-76.jpg",
-        "en": "Image general-2024-76.jpg"
+        "tr": "G.O.A.T. #8092",
+        "en": "G.O.A.T. #8092"
       },
       "subtitle": {
-        "tr": "Görüntü açıklamasını buraya yazın",
-        "en": "Write image description here"
+        "tr": "Takım arşivinden",
+        "en": "From the team archive"
       },
-      "category": "robots"
+      "category": "team"
     }
   ],
   "categories": {
