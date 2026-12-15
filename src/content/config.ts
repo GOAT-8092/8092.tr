@@ -1,31 +1,5 @@
 import { defineCollection, z } from 'astro:content';
 
-const teamCollection = defineCollection({
-  type: 'content',
-  schema: z.object({
-    name: z.string(),
-    roles: z.array(z.string()), // Updated to match actual data structure
-    year: z.number().int().min(2019).max(2030),
-    team: z.enum(['current', 'alumni', 'mentor']),
-    isCaptain: z.boolean().default(false),
-    isLeadMentor: z.boolean().default(false), // Added for mentors
-    bio: z.string().optional(),
-    skills: z.array(z.string()).optional(),
-    image: z.string().optional(),
-    socialMedias: z
-      .object({
-        // Updated to match actual property name
-        github: z.string().url().optional(),
-        linkedin: z.string().url().optional(),
-        instagram: z.string().url().optional(),
-        twitter: z.string().url().optional(),
-        website: z.string().url().optional(),
-        facebook: z.string().url().optional(),
-      })
-      .optional(),
-  }),
-});
-
 const projectCollection = defineCollection({
   type: 'content',
   schema: z.object({
@@ -73,7 +47,6 @@ const eventCollection = defineCollection({
 });
 
 export const collections = {
-  team: teamCollection,
   projects: projectCollection,
   blog: blogCollection,
   events: eventCollection,

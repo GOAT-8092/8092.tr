@@ -1,0 +1,144 @@
+---
+// Analytics.astro - Google Analytics 4, KVKK uyumlu onay ile.
+// Ziyaretçi "Kabul et" demeden gtag.js yüklenmez ve hiçbir çerez yazılmaz.
+// Ölçüm kimliği Vercel ortam değişkeninden gelir: PUBLIC_GA_ID (ör. G-XXXXXXXXXX).
+// Değişken yoksa bu bileşen hiçbir şey üretmez.
+import { getCurrentLanguage } from '../lib/i18n';
+
+const gaId = import.meta.env.PUBLIC_GA_ID as string | undefined;
+const lang = getCurrentLanguage(Astro);
+
+const text =
+  lang === 'en'
+    ? {
+        body: 'With your consent we use Google Analytics cookies to measure how many people our site reaches. If you decline, no measurement cookies are loaded.',
+        accept: 'Accept',
+        decline: 'Decline',
+        more: 'Cookie policy',
+        moreHref: '/en/cookie-policy/',
+      }
+    : {
+        body: 'Sitemizin kaç kişiye ulaştığını ölçmek için, onay verirseniz Google Analytics çerezlerini kullanıyoruz. Reddederseniz hiçbir ölçüm çerezi yüklenmez.',
+        accept: 'Kabul et',
+        decline: 'Reddet',
+        more: 'Çerez politikası',
+        moreHref: '/cerez-politikasi/',
+      };
+---
+
+{
+  gaId && (
+    <>
+      <div
+        id="consent-banner"
+        class="hidden fixed bottom-4 left-4 right-4 md:left-auto md:max-w-md z-[60] bg-white text-gray-800 rounded-xl shadow-2xl border border-gray-200 p-5"
+        role="dialog"
+        aria-live="polite"
+        aria-label={text.more}
+      >
+        <p class="text-sm leading-relaxed mb-4">
+          {text.body}{' '}
+          <a href={text.moreHref} class="text-primary underline hover:text-secondary">
+            {text.more}
+          </a>
+        </p>
+        <div class="flex gap-3 justify-end">
+          <button
+            type="button"
+            data-consent="denied"
+            class="px-4 py-2 rounded-full border border-gray-300 text-sm hover:bg-gray-100"
+          >
+            {text.decline}
+          </button>
+          <button
+            type="button"
+            data-consent="granted"
+            class="px-4 py-2 rounded-full bg-primary text-white text-sm hover:bg-secondary"
+          >
+            {text.accept}
+          </button>
+        </div>
+      </div>
+
+      <script is:inline define:vars={{ gaId }}>
+        (function () {
+          var KEY = 'goat8092-analytics-consent';
+          var banner = document.getElementById('consent-banner');
+          var loaded = false;
+
+          function loadGA() {
+            if (loaded) return;
+            loaded = true;
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function () {
+              window.dataLayer.push(arguments);
+            };
+            window.gtag('js', new Date());
+            window.gtag('config', gaId);
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId);
+            document.head.appendChild(s);
+          }
+
+          function clearGACookies() {
+            document.cookie.split(';').forEach(function (c) {
+              var name = c.split('=')[0].trim();
+              if (name === '_ga' || name.indexOf('_ga_') === 0) {
+                var host = location.hostname.replace(/^www\./, '');
+                ['', '; domain=.' + host, '; domain=' + location.hostname].forEach(function (d) {
+                  document.cookie = name + '=; Max-Age=0; path=/' + d;
+                });
+              }
+            });
+          }
+
+          function setConsent(value) {
+            try {
+              localStorage.setItem(KEY, value);
+            } catch (e) {}
+            if (banner) banner.classList.add('hidden');
+            if (value === 'granted') {
+              loadGA();
+            } else {
+              clearGACookies();
+              if (loaded) location.reload();
+            }
+          }
+
+          var stored = null;
+          try {
+            stored = localStorage.getItem(KEY);
+          } catch (e) {}
+
+          if (stored === 'granted') loadGA();
+          else if (stored !== 'denied' && banner) banner.classList.remove('hidden');
+
+          if (banner) {
+            banner.querySelectorAll('[data-consent]').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                setConsent(btn.getAttribute('data-consent'));
+              });
+            });
+          }
+
+          // Footer'daki "Çerez tercihleri" bağlantısı bunu çağırır.
+          window.openConsentSettings = function () {
+            if (banner) banner.classList.remove('hidden');
+          };
+
+          // data-ga-event="isim" taşıyan öğelere tıklanınca özel olay gönderilir.
+          // PDF indirme ve dış bağlantı tıklamalarını GA4'ün geliştirilmiş ölçümü zaten sayıyor.
+          document.addEventListener('click', function (e) {
+            var el = e.target && e.target.closest ? e.target.closest('[data-ga-event]') : null;
+            if (!el || typeof window.gtag !== 'function') return;
+            window.gtag('event', el.getAttribute('data-ga-event'), {
+              link_url: el.getAttribute('href') || undefined,
+              page_language: document.documentElement.lang,
+            });
+          });
+        })();
+      </script>
+    </>
+  )
+}

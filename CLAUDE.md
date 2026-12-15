@@ -38,7 +38,7 @@ src/
     - Navigation.astro     # Fixed navigation with smooth scroll
     - Hero.astro          # Landing section with animated elements
     - About.astro         # Complete club history 2019-2026
-    - Team.astro          # Current members + mentors with TypeScript data
+    - Team.astro          # Sub-team diagram (no personal names)
     - Projects.astro      # Team projects and initiatives
     - Gallery.astro       # Image gallery with Fancybox integration
     - Contact.astro       # Contact info and social links
@@ -76,14 +76,20 @@ public/
 4. **Mobile Menu**: JavaScript toggle functionality for mobile navigation
 5. **Smooth Scroll**: Custom scroll functions preserve original UX
 
-## Team Data Structure
+## Team Section and Personal Data
 
-Team members are managed via TypeScript interfaces in `src/data/teamMembers.ts`:
+The site no longer lists students or mentors by name (decided December 2026 with the
+mentors; MEB practice and KVKK). `Team.astro` shows the five sub-teams as a diagram,
+with text in `translations.ts` under `team.*`. Do not add names, portraits or
+name-based image filenames back. Gallery photos are allowed when the student's parent
+signed the photo consent in the enrolment form: see `docs/media/galeri-guncelleme.md`.
 
-- Current team members (2025-2026 - FRC REBUILT season)
-- Historical mentors (2019-2024)
-- Captain designation and roles
-- Helper functions for filtering and display
+## Analytics
+
+Google Analytics 4 is loaded by `src/components/Analytics.astro` only after the visitor
+accepts the consent banner. The measurement ID comes from the `PUBLIC_GA_ID` env var on
+Vercel; without it nothing is rendered. Visit numbers are used as _Reached_ evidence for
+the FIRST Impact Award.
 
 ## FIRST Core Values #memory
 

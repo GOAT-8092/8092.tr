@@ -1,5 +1,5 @@
 // Advanced Service Worker for FRC Team 8092 Website
-const CACHE_VERSION = '3.0.0';
+const CACHE_VERSION = '4.0.0';
 const CACHE_NAME = `goat-8092-v${CACHE_VERSION}`;
 const STATIC_CACHE = `goat-static-v${CACHE_VERSION}`;
 const IMAGE_CACHE = `goat-images-v${CACHE_VERSION}`;

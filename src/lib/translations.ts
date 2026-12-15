@@ -93,11 +93,11 @@ export const translations: Translations = {
         "Eylül 2021'de Tekirdağ Veliköy OSB Mesleki ve Teknik Anadolu Lisesi'nden öğrenciler de G.O.A.T. ekibine dahil olmuş ve takım iki okulun ortak FIRST Robotics Competition takımı olarak yoluna devam etmiştir.",
       season_2022_title: '2022 Sezonu – Rapid React',
       season_2022_description:
-        "Pandemi kısıtlamalarının hafiflemesiyle 2022 sezonunda FIRST Robotics Competition turnuvaları sahalara döndü. G.O.A.T. 8092, 18–20 Mart 2022'de Sanyer/İstanbul'da düzenlenen 2022 FIRST Robotics Competition Bosphorus Regional turnuvasına katıldı. Takım eleme yarışmaları sonunda 43 takım arasında 8. sırada yer aldı ve 5–3 galibiyet-mağlubiyet derecesi elde etti. Bu performansıyla 5. sıradaki ittifakın ilk tercihi olarak playoff turlarına yükseldi; çeyrek finalde 0–2 mağlup olarak elendi. Toplam maç derecesi 5–5 oldu.",
+        "Pandemi kısıtlamalarının hafiflemesiyle 2022 sezonunda FIRST Robotics Competition turnuvaları sahalara döndü. G.O.A.T. 8092, 18–20 Mart 2022'de Sarıyer/İstanbul'da düzenlenen 2022 FIRST Robotics Competition Bosphorus Regional turnuvasına katıldı. Takım eleme yarışmaları sonunda 43 takım arasında 8. sırada yer aldı ve 5–3 galibiyet-mağlubiyet derecesi elde etti. Bu performansıyla 5. sıradaki ittifakın ilk tercihi olarak playoff turlarına yükseldi; çeyrek finalde 0–2 mağlup olarak elendi. Toplam maç derecesi 5–5 oldu.",
       season_2023_title: '2023 Sezonu – Charged Up',
       season_2023_description:
-        "27–29 Mart 2023'te Sanyer/İstanbul'da gerçekleştirilen 2023 FIRST Robotics Competition Bosphorus Regional etkinliği, G.O.A.T. 8092'nin bu sezondaki tek resmi yarışı oldu. Takım, \"Charged Up\" sezonunun bu bölgesel turnuvasında 5 galibiyet ve 4 mağlubiyet ile 45 takım arasında 24. sırada yer aldı. G.O.A.T. 8092 bu sezonda playoff turlarına yükselemedi; ancak edindiği tecrübeler ve istikrar gelecekteki yıllara güçlü bir hazırlık sağladı.",
-      season_2024_title: '2024 Sezonu – Crescendo',
+        "27–29 Mart 2023'te Sarıyer/İstanbul'da gerçekleştirilen 2023 FIRST Robotics Competition Bosphorus Regional etkinliği, G.O.A.T. 8092'nin bu sezondaki tek resmi yarışı oldu. Takım, \"Charged Up\" sezonunun bu bölgesel turnuvasında 5 galibiyet ve 4 mağlubiyet ile 45 takım arasında 24. sırada yer aldı. G.O.A.T. 8092 bu sezonda playoff turlarına yükselemedi; ancak edindiği tecrübeler ve istikrar gelecekteki yıllara güçlü bir hazırlık sağladı.",
+      season_2024_title: '2024 Sezonu – CRESCENDO',
       season_2024_description:
         '2024 FIRST Robotics Competition sezonunda G.O.A.T. 8092 takımı resmi bir yarışmaya katılım göstermedi. Takım, bu dönemde kaynaklarını ve sponsor desteğini güçlendirmeye odaklandı. Nitekim 2024 yılı itibarıyla Çetin Group, Saray Alüminyum ve Yılmaz Kalıp gibi yeni sponsorlar ekibe destek verenler arasına katıldı. Resmi yarışmalara ara verilen bu sezonda, ekip içi eğitimler, robotik çalışmalar ve topluluk etkileşimleri sürdürüldü.',
       season_2024_note_title: 'Önemli Gelişme (2024):',
@@ -115,6 +115,9 @@ export const translations: Translations = {
         "🏆 Jüri Özel Ödülü (Judges' Award) – 2026 FIRST Robotics Competition Avrasya Regional",
       season_2026_award_description:
         "FIRST'in resmi tanımıyla: yarışma süresince jüri paneli, bir takımın benzersiz çabalarının, performansının veya dinamiklerinin tanınmayı hak ettiğine karar verebilir. G.O.A.T. 8092, 2026 Avrasya Bölgesel'inde sergilediği özgün takım kimliği ve dinamikleriyle bu takdir ödülüne layık görüldü.",
+      season_2027_title: '2027 Sezonu – BIOCORE',
+      season_2027_description:
+        'Yeni sezonun oyunu 9 Ocak 2027’de Kickoff’ta açıklanacak. Aralık 2026’da takıma 34 yeni öğrenci katıldı; kadro Kickoff’a kadar alt takım eğitimleriyle hazırlanıyor. 2026’dan iki ders çıkardık: kritik mekanizmaların birden fazla yedeğini üreteceğiz ve robotu sahaya çıkmadan önce saha ölçüleriyle deneyeceğiz.',
       stats_title: 'Yarışma İstatistikleri (2020-2026)',
       stats_seasons_label: 'Resmi FRC Sezonu',
       stats_awards_label: 'Resmi Ödül',
@@ -130,45 +133,43 @@ export const translations: Translations = {
 
     // Team Section
     team: {
-      title: 'Takım Üyelerimiz',
-      members: 'Takım Üyeleri',
-      mentors: 'Mentorlar',
-      captain: 'Kaptan',
-      leadMentor: 'Baş Mentor',
-      year: 'Yıl',
-      role: 'Rol',
-      badges: {
-        captain: 'Kaptan',
-        leadMentor: 'Baş Mentor',
+      title: 'Takımımız',
+      intro:
+        'Takım beş alt takıma bölünüyor. Her öğrenci en az bir alt takımda çalışıyor, birden fazlasında da yer alabiliyor. Yazılım ve elektrik gibi birbirine yakın alanlarda ortak çalışma sık oluyor.',
+      hub_label: 'Takım',
+      branches: {
+        mekanik: {
+          title: 'Mekanik',
+          description:
+            'Şasi ve mekanizma tasarımı, CAD, imalat ve montaj. Okulumuzun atölyesinde CNC ve kaynak işlerini kendimiz yapıyoruz.',
+        },
+        yazilim: {
+          title: 'Yazılım',
+          description:
+            'Java ve WPILib ile robot kodu, görüntü işleme, otonom rutinler, sürücü arayüzü ve dashboard.',
+        },
+        elektrik: {
+          title: 'Elektrik',
+          description: 'Motor sürücüleri, kablolama, CAN hattı, sensörler ve batarya yönetimi.',
+        },
+        guvenlik: {
+          title: 'Güvenlik',
+          description:
+            'Atölye ve pit güvenliği, ekipman kontrolü, FIRST güvenlik kurallarına uyum.',
+        },
+        halkla_iliskiler: {
+          title: 'Halkla İlişkiler',
+          description: 'Sponsor ilişkileri, sosyal medya, sunumlar ve topluluk etkinlikleri.',
+        },
       },
-      role_labels: {
-        mekanik: 'Mekanik',
-        guvenlik_kaptani: 'Güvenlik Kaptanı',
-        guvenlik: 'Güvenlik',
-        yazilim: 'Yazılım',
-        elektrik: 'Elektrik',
-        bas_mentor: 'Baş Mentor',
-        mentor: 'Mentor',
-      },
-      roles: {
-        'halil-ibrahim-oz': 'Takım Kaptanı',
-        'muhammet-mirac-aktemur': 'Mekanik ve Takım Kaptanı',
-        'emirhan-akin': 'Mekanik ve Güvenlik Kaptanı',
-        'alperen-dag': 'Yazılım ve Elektrik',
-        'huseyin-kalayci': 'Mekanik',
-        'toprak-talha-soylu': 'Yazılım ve Elektrik Kaptanı',
-        'elif-gulsum-senol': 'Güvenlik Kaptanı ve Mekanik',
-        'nurettin-nural': 'Elektrik Kaptanı ve Yazılım',
-        'hakan-kose': 'Baş Mentor',
-        'ecem-colak': 'Mentor',
-        'yagiz-engin': 'Mentor',
-        'omer-faruk-gunal': 'Mentor',
-        'ali-erkan-saruhan': 'Mentor',
-        'selin-ertan': 'Baş Mentor',
-        'kagan-bahadir-durgut': 'Mentor',
-        'hasret-okumus': 'Mentor',
-        'bugra-canata': 'Mentor',
-      },
+      mentoring_title: 'Mentorluk',
+      mentoring_text:
+        'Mentorlarımız öğretmenlerimiz, mühendisler ve takımdan mezun olup geri dönenlerden oluşuyor. Alt takımlara eğitim veriyor, teknik kararlarda yol gösteriyorlar.',
+      join_title: 'Takıma Katılım',
+      join_text:
+        'Yeni üye alımı her yıl Eylül–Ekim aylarında yapılıyor. Aralık 2026 itibarıyla takıma 34 yeni öğrenci katıldı ve 2027 sezonuna alt takım eğitimleriyle hazırlanıyor.',
+      privacy_note:
+        'Öğrencilerimizin ve mentorlarımızın kişisel bilgilerini korumak için bu bölümde isim ve portre fotoğrafı yer almıyor.',
     },
 
     // Projects Section
@@ -180,56 +181,56 @@ export const translations: Translations = {
       planned: 'Planlandı',
       category: 'Kategori',
       tags: 'Etiketler',
-      achievements: 'Baarılar',
+      achievements: 'Başarılar',
       teamMembers: 'Takım Üyeleri',
       viewProject: 'Projeyi İncele',
       cards: {
-        robot2025: {
-          title: 'FRC Robot 2025 - REEFSCAPE',
+        robot2026: {
+          title: 'FRC Robot 2026 – REBUILT',
           description:
-            '2025 sezonu için geliştirilen robotumuz. REEFSCAPE oyunu için tasarlanmış özel mekanizmalar ve otonom fonksiyonlar içerir.',
+            'Mecanum sürüşlü şasimizin üzerine taret, atıcı ve alım mekanizması kurduk. Limelight 3 kamerayla AprilTag hizalaması yapıyor. Bu robotla Avrasya Regional’da Jüri Özel Ödülü’nü aldık.',
           tags: 'Mekanik, Yazılım, Elektrik',
-          meta: '2025 Sezonu',
+          meta: '2026 Sezonu',
         },
-        outreach: {
-          title: 'STEM Eğitim Programları',
+        bobrekvakfi: {
+          title: 'Türk Böbrek Vakfı İş Birliği',
           description:
-            'Bölgemizdeki öğrencilere STEM eğitimi sunmak için düzenlediğimiz çeşitli workshop ve eğitim programları.',
-          tags: 'Eğitim, Toplum Hizmeti',
+            'Vakıfla Eylül 2025’te Çerkezköy Endüstriyel Fuarı’ndaki standımızda tanıştık. Mart 2026’da Kapaklı Diyaliz Merkezi’ni ziyaret ettik, hastalarla bir araya geldik. Bu görüşmeden okulda konferans ve ortak etkinlik planı çıktı.',
+          tags: 'Topluluk, Ortaklık',
+          meta: 'Eylül 2025’ten beri',
+        },
+        community: {
+          title: 'Topluluk Projeleri',
+          description:
+            'Atölyemizde soba üretip ihtiyaç sahiplerine ulaştırdık. Yaşlıları ziyaret ettik, özel ihtiyaçlı çocuklarla bir araya geldik. Mart 2026’da Çerkezköy’de yaklaşık 20 kg mama toplayıp sokak hayvanlarına dağıttık.',
+          tags: 'Sosyal Sorumluluk, Toplum Hizmeti',
           meta: 'Sürekli',
+        },
+        zeybek: {
+          title: 'Zeybek Oynayan Robot',
+          description:
+            'Robotumuzu zeybek kıyafetiyle giydirip oynattık. Robotiği yöresel kültürle buluşturan bu gösteri 2026’da jürinin de dikkatini çekti.',
+          tags: 'Kültür, Gösteri',
+          meta: '2026',
         },
         junior: {
           title: 'G.O.A.T. Jr.',
           description:
-            'Ortaokul öğrencileri için oluşturduğumuz alt takım. Genç yeteneklerin robotik ve STEM alanlarında gelişimini destekliyoruz.',
-          tags: 'Mentorluk, Eğitim',
-          meta: "2021'den beri",
+            'Veliköy Ortaokulu’nda kurduğumuz FIRST LEGO League takımı. Lise öğrencilerimiz yazılım ve mekanik tarafında destek veriyor; takım Mart 2026’daki FLL turnuvasına çıktı.',
+          tags: 'Mentorluk, FLL',
+          meta: '2024’ten beri',
         },
-        robot2024: {
-          title: 'FRC Robot 2024 - Crescendo',
+        outreach: {
+          title: 'Okul Ziyaretleri ve STEM',
           description:
-            '2024 sezonu Crescendo oyunu için tasarlanan robotumuz. Müzik temalı oyun için özel shooter ve intake mekanizmaları.',
-          tags: 'Mekanik, Yazılım, Elektrik',
-          meta: '2024 Sezonu',
-        },
-        website: {
-          title: 'Web Sitesi Geliştirme',
-          description:
-            'Takımımızın resmi web sitesi. Modern teknolojilerle geliştirilmiş, responsive ve kullanıcı dostu bir tasarım sunar.',
-          tags: 'Web, Yazılım',
-          meta: '2024',
-        },
-        sponsorship: {
-          title: 'Sponsorluk & Halkla İlişkiler',
-          description:
-            'Takımımızın sürdürülebilirliği için sponsorluk anlaşmaları ve toplumsal farkındalık projeleri yürütüyoruz.',
-          tags: 'PR, İş Geliştirme',
+            'Çerkezköy’deki ilkokul, ortaokul ve liselere giderek robotumuzu ve FIRST’ü tanıtıyoruz. GOAT Fest’te bölgedeki öğrencileri robotla buluşturuyoruz. ELMAS Programı kapsamında öğrenci proje fikirlerini kitapçık hâlinde İl Milli Eğitim Müdürlüğü’ne sunduk.',
+          tags: 'Eğitim, GOAT Fest, ELMAS',
           meta: 'Sürekli',
         },
         knowledgebase: {
-          title: 'G.O.A.T. Rehber Bilgi Tabanı',
+          title: 'Türkçe FRC Kaynakları',
           description:
-            'Notion üzerine kurulmuş bilgi tabanımız. FRC takımları için teknik rehberler, en iyi uygulamalar ve kaynaklar sunar.',
+            'Türkçe konuşan FRC takımları için hazırladığımız açık kaynaklar: GOAT Rehber bilgi tabanı, FRC Design Guide’ın Türkçe çevirisi ve sezon belgeleri sayfası.',
           tags: 'Bilgi Paylaşımı, Eğitim, FIRST',
           meta: 'Herkese Açık',
         },
@@ -775,10 +776,10 @@ export const translations: Translations = {
         'In September 2021 students from Veliköy OSB Vocational and Technical Anatolian High School joined G.O.A.T., turning the team into a joint FIRST Robotics Competition programme run by two schools.',
       season_2022_title: '2022 Season – Rapid React',
       season_2022_description:
-        'With pandemic restrictions easing, FIRST Robotics Competition returned to the field in 2022. G.O.A.T. 8092 competed at the 2022 FIRST Robotics Competition Bosphorus Regional (18–20 March, Sanyer/Istanbul), finishing qualifications 8th out of 43 teams with a 5–3 record. As the first pick of the 5th alliance the team reached the quarterfinals, where they fell 0–2. Overall match record for the season: 5–5.',
+        'With pandemic restrictions easing, FIRST Robotics Competition returned to the field in 2022. G.O.A.T. 8092 competed at the 2022 FIRST Robotics Competition Bosphorus Regional (18–20 March, Sarıyer/Istanbul), finishing qualifications 8th out of 43 teams with a 5–3 record. As the first pick of the 5th alliance the team reached the quarterfinals, where they fell 0–2. Overall match record for the season: 5–5.',
       season_2023_title: '2023 Season – Charged Up',
       season_2023_description:
-        'The 2023 FIRST Robotics Competition Bosphorus Regional (27–29 March, Sanyer/Istanbul) was the team’s only official event that season. G.O.A.T. 8092 finished with a 5–4 record, ranking 24th out of 45 teams. The team did not advance to the playoffs but continued building experience for future seasons.',
+        'The 2023 FIRST Robotics Competition Bosphorus Regional (27–29 March, Sarıyer/Istanbul) was the team’s only official event that season. G.O.A.T. 8092 finished with a 5–4 record, ranking 24th out of 45 teams. The team did not advance to the playoffs but continued building experience for future seasons.',
       season_2024_title: '2024 Season – CRESCENDO',
       season_2024_description:
         'In the 2024 FIRST Robotics Competition season G.O.A.T. 8092 did not attend an official event, focusing instead on strengthening resources and sponsorship. New supporters such as Çetin Group, Saray Aluminium, and Yılmaz Kalıp joined while the team continued internal training, robotics work, and community outreach.',
@@ -796,6 +797,9 @@ export const translations: Translations = {
       season_2026_award_title: "🏆 Judges' Award – Avrasya Regional",
       season_2026_award_description:
         "Per the official FIRST definition: during the course of the competition, the judging panel may decide a team's unique efforts, performance, or dynamics merit recognition. G.O.A.T. 8092's distinctive team identity and dynamics at the 2026 Avrasya Regional earned this recognition — the team's second official FIRST award.",
+      season_2027_title: '2027 Season – BIOCORE',
+      season_2027_description:
+        'The new game will be revealed at Kickoff on 9 January 2027. In December 2026, 34 new students joined the team, and the squad is preparing through sub-team training until Kickoff. We took two lessons from 2026: we will build more than one spare for critical mechanisms, and we will test the robot against real field dimensions before competing.',
       stats_title: 'Competition Stats (2020–2026)',
       stats_seasons_label: 'Official FRC Seasons',
       stats_awards_label: 'Official Awards',
@@ -812,44 +816,42 @@ export const translations: Translations = {
     // Team Section
     team: {
       title: 'Our Team',
-      members: 'Team Members',
-      mentors: 'Mentors',
-      captain: 'Captain',
-      leadMentor: 'Lead Mentor',
-      year: 'Year',
-      role: 'Role',
-      badges: {
-        captain: 'Captain',
-        leadMentor: 'Lead Mentor',
+      intro:
+        'The team is split into five sub-teams. Every student works in at least one and can join several. Closely related areas such as software and electrical often work together.',
+      hub_label: 'Team',
+      branches: {
+        mekanik: {
+          title: 'Mechanical',
+          description:
+            'Chassis and mechanism design, CAD, fabrication and assembly. We do our own CNC and welding work in our school workshop.',
+        },
+        yazilim: {
+          title: 'Software',
+          description:
+            'Robot code in Java with WPILib, vision, autonomous routines, driver interface and dashboard.',
+        },
+        elektrik: {
+          title: 'Electrical',
+          description: 'Motor controllers, wiring, the CAN bus, sensors and battery management.',
+        },
+        guvenlik: {
+          title: 'Safety',
+          description:
+            'Workshop and pit safety, equipment checks and compliance with FIRST safety rules.',
+        },
+        halkla_iliskiler: {
+          title: 'Public Relations',
+          description: 'Sponsor relations, social media, presentations and community events.',
+        },
       },
-      role_labels: {
-        mekanik: 'Mechanical',
-        guvenlik_kaptani: 'Safety Captain',
-        guvenlik: 'Safety',
-        yazilim: 'Software',
-        elektrik: 'Electrical',
-        bas_mentor: 'Lead Mentor',
-        mentor: 'Mentor',
-      },
-      roles: {
-        'halil-ibrahim-oz': 'Team Captain',
-        'muhammet-mirac-aktemur': 'Mechanical & Team Captain',
-        'emirhan-akin': 'Mechanical & Safety Captain',
-        'alperen-dag': 'Software & Electrical',
-        'huseyin-kalayci': 'Mechanical',
-        'toprak-talha-soylu': 'Software & Electrical Captain',
-        'elif-gulsum-senol': 'Safety Captain & Mechanical',
-        'nurettin-nural': 'Electrical Captain & Software',
-        'hakan-kose': 'Lead Mentor',
-        'ecem-colak': 'Mentor',
-        'yagiz-engin': 'Mentor',
-        'omer-faruk-gunal': 'Mentor',
-        'ali-erkan-saruhan': 'Mentor',
-        'selin-ertan': 'Lead Mentor',
-        'kagan-bahadir-durgut': 'Mentor',
-        'hasret-okumus': 'Mentor',
-        'bugra-canata': 'Mentor',
-      },
+      mentoring_title: 'Mentoring',
+      mentoring_text:
+        'Our mentors are teachers, engineers and alumni who came back to the team. They train the sub-teams and guide technical decisions.',
+      join_title: 'Joining the Team',
+      join_text:
+        'We recruit new members every September–October. As of December 2026, 34 new students have joined and are preparing for the 2027 season through sub-team training.',
+      privacy_note:
+        'To protect the personal information of our students and mentors, this section does not list names or portrait photos.',
     },
 
     // Projects Section
@@ -865,54 +867,54 @@ export const translations: Translations = {
       teamMembers: 'Team Members',
       viewProject: 'View Project',
       cards: {
-        robot2025: {
-          title: 'FRC Robot 2025 - REEFSCAPE',
+        robot2026: {
+          title: 'FRC Robot 2026 – REBUILT',
           description:
-            'Our robot developed for the 2025 season with custom mechanisms and autonomous features tailored to the REEFSCAPE game.',
+            'We built a turret, shooter and intake on top of our mecanum chassis. A Limelight 3 camera handles AprilTag alignment. With this robot we won the Judges’ Award at the Avrasya Regional.',
           tags: 'Mechanical, Software, Electrical',
-          meta: '2025 Season',
+          meta: '2026 Season',
         },
-        outreach: {
-          title: 'STEM Education Programmes',
+        bobrekvakfi: {
+          title: 'Partnership with the Turkish Kidney Foundation',
           description:
-            'Workshops and training sessions we organise to deliver STEM education to students in our region.',
-          tags: 'Education, Community Service',
+            'We met the foundation at our booth at the Çerkezköy Industrial Fair in September 2025. In March 2026 we visited the Kapaklı Dialysis Centre and spent time with patients. That meeting led to a planned conference at our school and joint events.',
+          tags: 'Community, Partnership',
+          meta: 'Since September 2025',
+        },
+        community: {
+          title: 'Community Projects',
+          description:
+            'We built stoves in our workshop and delivered them to families in need. We visited elderly people and spent time with children with special needs. In March 2026 we collected about 20 kg of pet food and distributed it to street animals in Çerkezköy.',
+          tags: 'Social Responsibility, Service',
           meta: 'Ongoing',
+        },
+        zeybek: {
+          title: 'The Zeybek-Dancing Robot',
+          description:
+            'We dressed our robot in a traditional zeybek costume and made it dance. The show connects robotics with local culture and caught the judges’ attention in 2026.',
+          tags: 'Culture, Show',
+          meta: '2026',
         },
         junior: {
           title: 'G.O.A.T. Jr.',
           description:
-            'Our junior squad for middle-school students, helping young talents grow in robotics and STEM.',
-          tags: 'Mentorship, Education',
-          meta: 'Since 2021',
+            'A FIRST LEGO League team we started at Veliköy Middle School. Our high-school students support it on software and mechanics; the team competed in the March 2026 FLL tournament.',
+          tags: 'Mentoring, FLL',
+          meta: 'Since 2024',
         },
-        robot2024: {
-          title: 'FRC Robot 2024 - CRESCENDO',
+        outreach: {
+          title: 'School Visits and STEM',
           description:
-            'Our robot engineered for the Crescendo season with music-themed shooter and intake mechanisms.',
-          tags: 'Mechanical, Software, Electrical',
-          meta: '2024 Season',
-        },
-        website: {
-          title: 'Website Development',
-          description:
-            'The official team website, built with modern technologies and a responsive, user-friendly design.',
-          tags: 'Web, Software',
-          meta: '2024',
-        },
-        sponsorship: {
-          title: 'Sponsorship & Public Relations',
-          description:
-            'We nurture sustainability through sponsorship agreements and community awareness projects.',
-          tags: 'PR, Business Development',
+            'We visit primary, middle and high schools in Çerkezköy to show our robot and introduce FIRST. At GOAT Fest we bring local students together with the robot. Through the ELMAS Program we presented student project ideas as a booklet to the Provincial Directorate of National Education.',
+          tags: 'Education, GOAT Fest, ELMAS',
           meta: 'Ongoing',
         },
         knowledgebase: {
-          title: 'G.O.A.T. Guide Knowledge Base',
+          title: 'Turkish FRC Resources',
           description:
-            'Our Notion-based knowledgebase offering technical guides, best practices, and resources for FRC teams.',
+            'Open resources we prepared for Turkish-speaking FRC teams: the GOAT Rehber knowledge base, a Turkish translation of the FRC Design Guide and our season documents page.',
           tags: 'Knowledge Sharing, Education, FIRST',
-          meta: 'Public Access',
+          meta: 'Public',
         },
       },
       cta_title: 'Would You Like to Join Our Projects?',

@@ -1,205 +1,79 @@
 ---
-import { Image } from 'astro:assets';
-import { currentTeamMembers, teamMentors } from '../data/teamMembers';
+// Team.astro - Takımın alt takım yapısı. Kişisel bilgi (isim, fotoğraf) bilerek yer almıyor.
 import { getCurrentLanguage, getTranslation } from '../lib/i18n';
 import { translations } from '../lib/translations';
 
 const currentLang = getCurrentLanguage(Astro);
 const t = (key: string) => getTranslation(translations, currentLang, key);
 
-const getRoleLabel = (id: string) => {
-  const key = `team.roles.${id}`;
-  const translated = t(key);
-  return translated === key ? undefined : translated;
-};
-
-const normalizeRoleKey = (value: string) =>
-  value
-    .toLocaleLowerCase('tr-TR')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, '_')
-    .replace(/^_+|_+$/g, '');
-
-const translateRoleLabel = (role: string) => {
-  const key = `team.role_labels.${normalizeRoleKey(role)}`;
-  const translated = t(key);
-  return translated === key ? role : translated;
-};
-
-const translateRoles = (roles?: string[]) => (roles ?? []).map(translateRoleLabel);
-
-
-const getMentorRoleLabels = (mentor: (typeof teamMentors)[number]) => {
-  const labels = [...translateRoles(mentor.roles)];
-  const mapped = getRoleLabel(mentor.id);
-  if (!labels.length && mapped) {
-    labels.push(mapped);
-  }
-  return labels;
-};
-
-// Import all images from public/img
-const images = import.meta.glob<{ default: ImageMetadata }>('/public/img/*.{jpg,jpeg,png,JPG,JPEG,PNG}');
-
-// Helper function to get image module
-async function getImageSrc(imagePath: string) {
-  if (!imagePath) return null;
-
-  // Check if it's a full path or just filename
-  const filename = imagePath.includes('/') ? imagePath.split('/').pop() : imagePath;
-  const imageSrc = images[`/public/img/${filename}`];
-
-  if (imageSrc) {
-    const mod = await imageSrc();
-    return mod.default;
-  }
-
-  // If no optimized image found, return null (will show placeholder)
-  return null;
-}
-
-// Process team members with optimized images
-const membersWithImages = await Promise.all(
-  currentTeamMembers.map(async (member) => ({
-    ...member,
-    optimizedImage: await getImageSrc(member.image)
-  }))
-);
-
-const mentorsWithImages = await Promise.all(
-  teamMentors.map(async (mentor) => ({
-    ...mentor,
-    optimizedImage: await getImageSrc(mentor.image)
-  }))
-);
+const branches = [
+  { key: 'mekanik', icon: 'fas fa-cogs' },
+  { key: 'yazilim', icon: 'fas fa-code' },
+  { key: 'elektrik', icon: 'fas fa-bolt' },
+  { key: 'guvenlik', icon: 'fas fa-hard-hat' },
+  { key: 'halkla_iliskiler', icon: 'fas fa-bullhorn' },
+] as const;
 ---
 
 <section id="takim" class="py-20 bg-gray-100 scroll-mt-24">
   <div class="container mx-auto px-4">
-    <h2 class="text-4xl font-bold text-center text-gray-800 mb-16">{t('team.title')}</h2>
+    <h2 class="text-4xl font-bold text-center text-gray-800 mb-6">{t('team.title')}</h2>
+    <p class="text-lg text-gray-600 text-center max-w-3xl mx-auto mb-14">{t('team.intro')}</p>
 
-    <!-- Current Team Members (Captains + Regular Members) -->
-    <div class="mb-12">
-      <h3 class="text-2xl font-semibold text-gray-700 text-center mb-8">{t('team.members')}</h3>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-        {membersWithImages.map((member) => (
-          <div class="glass-card overflow-hidden relative">
-            {member.roles?.length > 0 && (
-              <div class="absolute top-2 z-10 flex flex-col gap-2 items-start" style="left:0.5rem;">
-                {translateRoles(member.roles).map((role) => (
-                  <span
-                    class="bg-primary text-white text-sm px-2 py-1 rounded-lg"
-                  >
-                    {role}
-                  </span>
-                ))}
-              </div>
-            )}
-            {member.isCaptain && (
-              <div class="absolute top-2 right-2 z-10">
-                <span class="bg-accent text-white text-sm font-bold px-2 py-1 rounded-lg">{t('team.badges.captain')}</span>
-              </div>
-            )}
-            <div class="w-full h-64 team-member-image">
-              {member.optimizedImage ? (
-                <Image
-                  src={member.optimizedImage}
-                  alt={member.name}
-                  width={300}
-                  height={256}
-                  loading="lazy"
-                  class="w-full h-64 object-cover object-center"
-                  format="webp"
-                  quality={80}
-                />
-              ) : (
-                <div class="w-full h-64 bg-gray-200 flex items-center justify-center">
-                  <span class="text-gray-500 text-sm">{t('common.no_image')}</span>
-                </div>
-              )}
-            </div>
-            <div class="p-6">
-              <h3 class="text-xl font-semibold text-gray-800">{member.name}</h3>
-              <div class="flex flex-row items-center justify-between mt-2">
-                <p class="text-gray-500 text-sm mb-0">{member.year}</p>
-                {/* Placeholder for future member social icons */}
-              </div>
-            </div>
-          </div>
+    <div class="max-w-6xl mx-auto">
+      <!-- Merkez -->
+      <div class="flex justify-center">
+        <div
+          class="text-white rounded-2xl shadow-lg px-10 py-6 text-center"
+          style="background: linear-gradient(135deg, #512f75 0%, #7e46a8 100%);"
+        >
+          <p class="text-sm uppercase tracking-widest opacity-80">{t('team.hub_label')}</p>
+          <p class="text-3xl font-bold">G.O.A.T. #8092</p>
+        </div>
+      </div>
+
+      <!-- Bağlantı çizgileri (geniş ekran) -->
+      <div class="hidden lg:block relative h-12" aria-hidden="true">
+        <div class="absolute left-1/2 top-0 h-6 w-px bg-[#512f75]/40"></div>
+        <div class="absolute left-[10%] right-[10%] top-6 h-px bg-[#512f75]/40"></div>
+        {[10, 30, 50, 70, 90].map((left) => (
+          <div class="absolute top-6 h-6 w-px bg-[#512f75]/40" style={`left: ${left}%`}></div>
         ))}
       </div>
-    </div>
+      <div class="lg:hidden h-8" aria-hidden="true"></div>
 
-    <!-- Team Mentors Section (Lead + Regular Mentors) -->
-    <div class="mt-16 pt-16 border-t border-gray-300">
-      <h3 class="text-3xl font-bold text-center text-gray-800 mb-12">{t('team.mentors')}</h3>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-        {mentorsWithImages.map((mentor) => (
-          <div class="glass-card overflow-hidden relative">
-            {mentor.isLeadMentor && (
-              <div class="absolute top-2 right-2 z-10">
-                <span class="bg-accent text-white text-sm font-bold px-2 py-1 rounded-lg">{t('team.badges.leadMentor')}</span>
-              </div>
-            )}
-            <div class="w-full h-64 team-member-image">
-                {mentor.optimizedImage ? (
-                  <Image
-                    src={mentor.optimizedImage}
-                    alt={mentor.name}
-                    width={300}
-                    height={256}
-                    loading="lazy"
-                    class="w-full h-64 object-cover object-center"
-                    format="webp"
-                    quality={80}
-                  />
-                ) : (
-                  <div class="w-full h-64 bg-gray-200 flex items-center justify-center">
-                    <span class="text-gray-500 text-sm">{t('common.no_image')}</span>
-                  </div>
-                )}
+      <!-- Alt takımlar -->
+      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6" role="list">
+        {branches.map((branch) => (
+          <li class="bg-white rounded-xl shadow-md p-6 text-center border-t-4 border-primary">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-[#512f75]/10 flex items-center justify-center">
+              <i class={`${branch.icon} text-2xl text-primary`} aria-hidden="true"></i>
             </div>
-            <div class="p-6">
-              <h3 class="text-xl font-semibold text-gray-800">{mentor.name}</h3>
-              <p class="text-gray-600">{getMentorRoleLabels(mentor).join(', ')}</p>
-              <div class="flex flex-row items-center justify-between mt-2">
-                <p class="text-gray-500 text-sm mb-0">{mentor.year}</p>
-                {mentor.socialMedias && (
-                  <div class="flex flex-row gap-1 items-center">
-                    {mentor.socialMedias.instagram && (
-                      <a href={mentor.socialMedias.instagram} target="_blank" rel="noopener" aria-label="Instagram" class="w-8 h-8 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-full flex items-center justify-center hover:shadow-md hover:scale-110 transition-all duration-200">
-                        <i class="fab fa-instagram text-sm"></i>
-                      </a>
-                    )}
-                    {mentor.socialMedias.linkedin && (
-                      <a href={mentor.socialMedias.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn" class="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center hover:shadow-md hover:scale-110 transition-all duration-200">
-                        <i class="fab fa-linkedin text-sm"></i>
-                      </a>
-                    )}
-                    {mentor.socialMedias.twitter && (
-                      <a href={mentor.socialMedias.twitter} target="_blank" rel="noopener" aria-label="Twitter" class="w-8 h-8 bg-blue-400 text-white rounded-full flex items-center justify-center hover:shadow-md hover:scale-110 transition-all duration-200">
-                        <i class="fab fa-twitter text-sm"></i>
-                      </a>
-                    )}
-                    {mentor.socialMedias.facebook && (
-                      <a href={mentor.socialMedias.facebook} target="_blank" rel="noopener" aria-label="Facebook" class="w-8 h-8 bg-blue-700 text-white rounded-full flex items-center justify-center hover:shadow-md hover:scale-110 transition-all duration-200">
-                        <i class="fab fa-facebook text-sm"></i>
-                      </a>
-                    )}
-                    {mentor.socialMedias.website && (
-                      <a href={mentor.socialMedias.website} target="_blank" rel="noopener" aria-label="Website" class="w-8 h-8 bg-gray-600 text-white rounded-full flex items-center justify-center hover:shadow-md hover:scale-110 transition-all duration-200">
-                        <i class="fas fa-globe text-sm"></i>
-                      </a>
-                    )}
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
+            <h3 class="text-xl font-bold text-gray-800 mb-2">{t(`team.branches.${branch.key}.title`)}</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">{t(`team.branches.${branch.key}.description`)}</p>
+          </li>
         ))}
+      </ul>
+
+      <!-- Mentorluk ve katılım -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-lg font-bold text-secondary mb-2">
+            <i class="fas fa-chalkboard-teacher mr-2" aria-hidden="true"></i>{t('team.mentoring_title')}
+          </h3>
+          <p class="text-gray-600">{t('team.mentoring_text')}</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-md p-6">
+          <h3 class="text-lg font-bold text-secondary mb-2">
+            <i class="fas fa-user-plus mr-2" aria-hidden="true"></i>{t('team.join_title')}
+          </h3>
+          <p class="text-gray-600">{t('team.join_text')}</p>
+        </div>
       </div>
+
+      <p class="text-sm text-gray-500 text-center mt-8">
+        <i class="fas fa-user-shield mr-1" aria-hidden="true"></i>{t('team.privacy_note')}
+      </p>
     </div>
   </div>
 </section>

@@ -8,55 +8,32 @@ const t = (key: string) => getTranslation(translations, currentLang, key);
 const translationsObj = getTranslations(currentLang);
 
 const projectCardsConfig = [
-  {
-    key: 'robot2025',
-    icon: 'fas fa-robot',
-    gradient: 'from-primary to-secondary',
-    tagClasses: ['bg-primary', 'bg-secondary', 'bg-accent']
-  },
-  {
-    key: 'outreach',
-    icon: 'fas fa-users',
-    gradient: 'from-secondary to-accent',
-    tagClasses: ['bg-primary', 'bg-secondary']
-  },
-  {
-    key: 'junior',
-    icon: 'fas fa-graduation-cap',
-    gradient: 'from-accent to-primary',
-    tagClasses: ['bg-primary', 'bg-secondary']
-  },
-  {
-    key: 'robot2024',
-    icon: 'fas fa-cog',
-    gradient: 'from-primary to-secondary',
-    tagClasses: ['bg-primary', 'bg-secondary', 'bg-accent']
-  },
-  {
-    key: 'website',
-    icon: 'fas fa-code',
-    gradient: 'from-secondary to-accent',
-    tagClasses: ['bg-primary', 'bg-secondary']
-  },
-  {
-    key: 'sponsorship',
-    icon: 'fas fa-handshake',
-    gradient: 'from-accent to-primary',
-    tagClasses: ['bg-primary', 'bg-secondary']
-  },
+  { key: 'robot2026', icon: 'fas fa-robot', tagClasses: ['bg-primary', 'bg-secondary', 'bg-accent'] },
+  { key: 'bobrekvakfi', icon: 'fas fa-hand-holding-heart', tagClasses: ['bg-primary', 'bg-secondary'] },
+  { key: 'community', icon: 'fas fa-fire', tagClasses: ['bg-primary', 'bg-secondary'] },
+  { key: 'zeybek', icon: 'fas fa-music', tagClasses: ['bg-primary', 'bg-secondary'] },
+  { key: 'junior', icon: 'fas fa-graduation-cap', tagClasses: ['bg-primary', 'bg-secondary'] },
+  { key: 'outreach', icon: 'fas fa-school', tagClasses: ['bg-primary', 'bg-secondary', 'bg-accent'] },
   {
     key: 'knowledgebase',
     icon: 'fas fa-book',
-    gradient: 'from-primary to-accent',
-    tagClasses: ['bg-primary', 'bg-secondary', 'bg-accent']
-  }
+    tagClasses: ['bg-primary', 'bg-secondary', 'bg-accent'],
+    links: [
+      { href: 'https://rehber.8092.tr', label: 'GOAT Rehber' },
+      { href: 'https://frcdesign.8092.tr', label: 'FRC Design Guide' },
+    ],
+  },
 ] as const;
 
 const cardsTranslations = (translationsObj.projects?.cards ?? {}) as Record<string, any>;
 
 const projectCardData = projectCardsConfig.map(card => {
   const content = cardsTranslations[card.key] ?? {};
-  const tags = Array.isArray(content.tags) ? content.tags : [];
+  const tags = Array.isArray(content.tags)
+    ? content.tags
+    : typeof content.tags === 'string'
+      ? content.tags.split(',').map((tag: string) => tag.trim())
+      : [];
   return { ...card, content, tags };
 });
 ---
@@ -85,20 +62,19 @@ const projectCardData = projectCardsConfig.map(card => {
               </div>
               <div class="flex justify-between items-center">
                 <span class="text-sm text-gray-500">{card.content.meta}</span>
-                {card.key === 'knowledgebase' ? (
-                  <a
-                    href="https://rehber.8092.tr"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-primary hover:text-secondary transition-colors"
-                    aria-label={card.content.title}
-                  >
-                    <i class="fas fa-external-link-alt"></i>
-                  </a>
-                ) : (
-                  <button class="text-primary hover:text-secondary transition-colors" aria-label={card.content.title}>
-                    <i class="fas fa-external-link-alt"></i>
-                  </button>
+                {'links' in card && (
+                  <div class="flex gap-3">
+                    {card.links.map((link) => (
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-primary hover:text-secondary transition-colors text-sm"
+                      >
+                        {link.label} <i class="fas fa-external-link-alt text-xs" aria-hidden="true"></i>
+                      </a>
+                    ))}
+                  </div>
                 )}
               </div>
             </div>

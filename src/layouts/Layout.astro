@@ -9,6 +9,7 @@ import '../styles/global.css';
 import PerformanceMonitor from '../components/PerformanceMonitor.astro';
 import PWAInstall from '../components/PWAInstall.astro';
 import AccessibilityToolbar from '../components/AccessibilityToolbar.astro';
+import Analytics from '../components/Analytics.astro';
 import { getCurrentLanguage, removeLangFromPath } from '../lib/i18n';
 
 export interface Props {
@@ -280,6 +281,9 @@ const currentLocale = currentLang === 'en' ? 'en_US' : 'tr_TR';
 
     <!-- Accessibility Toolbar -->
     <AccessibilityToolbar />
+
+    <!-- Google Analytics 4 (yalnızca onayla yüklenir) -->
+    <Analytics />
 
     <script>
       // Import jQuery and Fancybox

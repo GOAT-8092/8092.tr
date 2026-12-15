@@ -200,13 +200,31 @@ const firstValueKeys = ['discovery', 'innovation', 'impact', 'inclusion', 'teamw
             </a>
             <span>•</span>
             <a
-              href="https://github.com/GOAT-8092/website"
+              href="https://github.com/GOAT-8092/8092.tr"
               target="_blank"
               rel="noopener"
               class="hover:opacity-100 transition-opacity"
             >
               <i class="fab fa-github mr-1"></i>{t('footer.source')}
             </a>
+            {import.meta.env.PUBLIC_GA_ID && (
+              <>
+                <span>•</span>
+                <a
+                  href={currentLang === 'en' ? '/en/cookie-policy/' : '/cerez-politikasi/'}
+                  class="hover:opacity-100 transition-opacity"
+                >
+                  {currentLang === 'en' ? 'Cookie policy' : 'Çerez politikası'}
+                </a>
+                <button
+                  type="button"
+                  onclick="window.openConsentSettings && window.openConsentSettings()"
+                  class="underline hover:opacity-100 transition-opacity"
+                >
+                  {currentLang === 'en' ? 'Cookie settings' : 'Çerez tercihleri'}
+                </button>
+              </>
+            )}
           </div>
         </div>
       </div>
