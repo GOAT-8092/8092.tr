@@ -184,7 +184,7 @@ Team members are managed via TypeScript interfaces in `src/data/teamMembers.ts`:
 
 - [Instagram](https://www.instagram.com/goat8092/)
 - [Twitter](https://x.com/goat8092)
-- [LinkedIn](https://www.linkedin.com/company/greatest-of-all-times-8092/)
+- [LinkedIn](https://www.linkedin.com/company/goat8092/)
 - [YouTube](https://www.youtube.com/@greatestofalltimes8092)
 
 ## 🔧 Development Notes
